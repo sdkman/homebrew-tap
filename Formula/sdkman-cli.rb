@@ -1,29 +1,29 @@
 class SdkmanCli < Formula
   desc "SDKMAN! the Software Development Kit Manager"
   homepage "https://sdkman.io"
-  url "https://github.com/sdkman/sdkman-cli/releases/download/5.24.0/sdkman-cli-5.24.0.zip"
-  sha256 "b765ef213c7b3dd731815e42f398b6e2eef1053b38d32ecc09a9f6d51c8ee948"
+  url "https://github.com/sdkman/sdkman-cli/releases/download/5.24.1/sdkman-cli-5.24.1.zip"
+  sha256 "4f81e288a7fa11708546253a8f551a4612b4444816360e7494831b7d370ac18c"
   license "Apache-2.0"
 
   resource "sdkman_cli_native" do
     on_macos do
       on_arm do
-        url "https://github.com/sdkman/sdkman-cli-native/releases/download/v0.8.0/sdkman-cli-native-0.8.0-aarch64-apple-darwin.zip"
-        sha256 "00c89bc5297b467510be1986ccfac8cd3347de3218ca82ae323a6203c0ce739e"
+        url "https://github.com/sdkman/sdkman-cli-native/releases/download/v0.8.1/sdkman-cli-native-0.8.1-aarch64-apple-darwin.zip"
+        sha256 "df94afbf4ee17dcdc5213cc07554d5d825dbf12c2e89c321ec7c6890017ea4fc"
       end
       on_intel do
-        url "https://github.com/sdkman/sdkman-cli-native/releases/download/v0.8.0/sdkman-cli-native-0.8.0-x86_64-apple-darwin.zip"
-        sha256 "3a7b03d2968e10a5d2a8831d6d6e521b5f57ce1c665db14c88159fdd21b93110"
+        url "https://github.com/sdkman/sdkman-cli-native/releases/download/v0.8.1/sdkman-cli-native-0.8.1-x86_64-apple-darwin.zip"
+        sha256 "70050a97c820cdde03f12f72de72e43d455af6b3f1a74e43940607522ccd07fa"
       end
     end
     on_linux do
       on_arm do
-        url "https://github.com/sdkman/sdkman-cli-native/releases/download/v0.8.0/sdkman-cli-native-0.8.0-aarch64-unknown-linux-gnu.zip"
-        sha256 "f1edd9b2d63908a9dd9079d6ed971da8a32ed6ce046a7216720beff507b25754"
+        url "https://github.com/sdkman/sdkman-cli-native/releases/download/v0.8.1/sdkman-cli-native-0.8.1-aarch64-unknown-linux-gnu.zip"
+        sha256 "d4cd5fbcf8b0f08e1cf241c41856ea4ea14248e64e002c0d830d74438fecc7e4"
       end
       on_intel do
-        url "https://github.com/sdkman/sdkman-cli-native/releases/download/v0.8.0/sdkman-cli-native-0.8.0-x86_64-unknown-linux-gnu.zip"
-        sha256 "91cc56bce077fb605172d6bb3182ab2a1b1711d64f12a8bbb1910dc11d561397"
+        url "https://github.com/sdkman/sdkman-cli-native/releases/download/v0.8.1/sdkman-cli-native-0.8.1-x86_64-unknown-linux-gnu.zip"
+        sha256 "1dd6bd1f38291d8f6b6316e1902482069903c644f88a98cc390f16a5d3476423"
       end
     end
   end
